@@ -1,0 +1,10 @@
+FIRST MACHINE LEARNING CLASSIFIER
+Decision Tree Classifier
+
+Accuracy: 90.00%
+Mean Squared Error: 0.1000
+
+Confusion Matrix:
+[11, 0, 0]
+[0, 9, 2]
+[0, 1, 7]
